@@ -1,0 +1,16 @@
+{
+  "name": "portal-fun",
+  "version": "1.0.0",
+  "description": "Portal Fun: a WebXR portal-gun game for Meta Quest 3 with multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
